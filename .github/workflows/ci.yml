@@ -117,7 +117,7 @@ jobs:
       # No GITHUB_TOKEN here: pull request decoration is done by the SonarCloud
       # GitHub App, the scanner itself only needs SONAR_TOKEN.
       - name: SonarCloud Scan
-        uses: SonarSource/sonarqube-scan-action@v8.5.0
+        uses: SonarSource/sonarqube-scan-action@v8.5.1
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
