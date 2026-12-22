@@ -47,7 +47,7 @@ sf lightning generate component --type lwc -n helloWorld -d force-app/main/defau
 
 ### Git hooks
 
-The project includes client-side pre-commit git hooks using [husky](https://github.com/typicode/husky) and [lint-staged](https://github.com/okonet/lint-staged). After installing all project dependencies, Prettier, Linter and unit tests are automatically executed before each commit.
+The project includes client-side pre-commit git hooks using [husky](https://github.com/typicode/husky) and [lint-staged](https://github.com/lint-staged/lint-staged). After installing all project dependencies, Prettier, ESLint and the unit tests of the changed components run automatically before each commit.
 
 ### Prettier
 
@@ -102,7 +102,7 @@ Local Dev for Lightning Web Components lets you create and modify components lev
 To debug and troubleshoot Lightning Web Components, in addition to enabling [Debug Mode in Salesforce](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.debug_mode_enable), you should also configure the following settings in [Chrome Dev Tools](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.debug_dev_tools):
 
 - Enable custom formatters under Settings --> Preferences
-- User the Ignore List to ignore framework code while troubleshooting. Add the following two patterns under Settings --> Ignore List:
+- Use the Ignore List to ignore framework code while troubleshooting. Add the following two patterns under Settings --> Ignore List:
   - `/aura_prod.*.js$`
   - `/components/.*.js$`
 
